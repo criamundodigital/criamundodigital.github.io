@@ -8,10 +8,12 @@
 <style>
   * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; }
   body { background:#fffaf2; color:#33241a; }
-  header { background:linear-gradient(135deg,#2b1a4d 0%,#5b2a86 55%,#e07b1f 130%); color:#fff; text-align:center; padding:64px 20px 56px; }
-  .logo { font-size:3rem; font-weight:800; letter-spacing:-1px; }
+  header { background:linear-gradient(135deg,#2b1a4d 0%,#5b2a86 55%,#e07b1f 130%); color:#fff; text-align:center; padding:48px 20px 0; overflow:hidden; }
+  .logo-img { width:150px; height:150px; object-fit:cover; border-radius:50%; border:5px solid rgba(255,255,255,.85); box-shadow:0 16px 36px rgba(0,0,0,.35); background:#fff; }
+  .logo { font-size:3.2rem; font-weight:800; letter-spacing:-1px; margin-top:16px; }
   .logo span { color:#ffb347; }
-  .tag { margin-top:10px; font-size:1.12rem; color:#f3e4ff; }
+  .tag { margin:12px auto 0; font-size:1.18rem; color:#f3e4ff; max-width:720px; line-height:1.55; }
+  .hero-img { display:block; width:min(1040px,100%); margin:36px auto 0; border-radius:26px 26px 0 0; box-shadow:0 -10px 40px rgba(0,0,0,.25); }
   .hero-btn { display:inline-block; margin-top:26px; background:#ffb347; color:#3a1c00; font-weight:800; text-decoration:none; padding:14px 28px; border-radius:999px; box-shadow:0 10px 24px rgba(0,0,0,.25); }
   main { max-width:880px; margin:0 auto; padding:44px 20px 20px; }
   h2.section { font-size:1.7rem; text-align:center; }
@@ -44,12 +46,23 @@
 </head>
 <body>
   <header>
+    <img class="logo-img" src="logo-criamundo.webp" alt="Logotipo da CriaMundo">
     <div class="logo">Cria<span>Mundo</span></div>
-    <p class="tag">Produtos digitais criativos para toda a família ✨</p>
-    <a class="hero-btn" href="#produtos">Ver produtos</a>
+    <p class="tag">Criamos produtos digitais que despertam imaginação, aprendizado e momentos em família — para crianças, adultos, educadores e todo mundo que ama criar. ✨</p>
+    <a class="hero-btn" href="#produtos">Conhecer nossos produtos</a>
+    <img class="hero-img" src="hero-criamundo.webp" alt="Famílias criando, colorindo e aprendendo juntas">
   </header>
 
   <main>
+    <h2 class="section">Um mundo de criação para cada momento</h2>
+    <p class="sub">Da infância à vida adulta, a CriaMundo transforma ideias em experiências digitais cheias de cor, aprendizado e alegria.</p>
+    <div class="grid" style="margin-bottom:52px;">
+      <div class="soon"><div class="icon">👨‍👩‍👧‍👦</div><h4>Para famílias</h4><p>Momentos juntos, longe das telas e perto de quem importa.</p></div>
+      <div class="soon"><div class="icon">🎨</div><h4>Para crianças</h4><p>Colorir, brincar, imaginar e aprender se divertindo.</p></div>
+      <div class="soon"><div class="icon">🧠</div><h4>Para adultos</h4><p>Relaxar, criar e cuidar da mente com atividades prazerosas.</p></div>
+      <div class="soon"><div class="icon">🍎</div><h4>Para educadores</h4><p>Materiais criativos para sala de aula e para casa.</p></div>
+    </div>
+
     <h2 class="section" id="produtos">Nossos produtos</h2>
     <p class="sub">Feitos com carinho, entregues na hora no seu e-mail.</p>
 
