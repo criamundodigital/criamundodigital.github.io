@@ -8,12 +8,18 @@
 <style>
   * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; }
   body { background:#fffaf2; color:#33241a; }
-  header { background:linear-gradient(135deg,#2b1a4d 0%,#5b2a86 55%,#e07b1f 130%); color:#fff; text-align:center; padding:48px 20px 0; overflow:hidden; }
-  .logo-img { width:150px; height:150px; object-fit:cover; border-radius:50%; border:5px solid rgba(255,255,255,.85); box-shadow:0 16px 36px rgba(0,0,0,.35); background:#fff; }
-  .logo { font-size:3.2rem; font-weight:800; letter-spacing:-1px; margin-top:16px; }
+  nav { background:#2b1a4d; color:#fff; display:flex; align-items:center; gap:14px; padding:12px 28px; position:sticky; top:0; z-index:10; box-shadow:0 4px 18px rgba(0,0,0,.25); }
+  .logo-img { width:54px; height:54px; object-fit:cover; border-radius:50%; border:2px solid rgba(255,255,255,.85); background:#fff; }
+  .logo { font-size:1.7rem; font-weight:800; letter-spacing:-.5px; }
   .logo span { color:#ffb347; }
-  .tag { margin:12px auto 0; font-size:1.18rem; color:#f3e4ff; max-width:720px; line-height:1.55; }
-  .hero-img { display:block; width:min(1040px,100%); margin:36px auto 0; border-radius:26px 26px 0 0; box-shadow:0 -10px 40px rgba(0,0,0,.25); }
+  nav .links { margin-left:auto; display:flex; gap:22px; }
+  nav .links a { color:#f3e4ff; text-decoration:none; font-weight:600; }
+  header { position:relative; color:#fff; }
+  .hero-img { display:block; width:100%; max-height:560px; object-fit:cover; }
+  .hero-text { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding:0 8vw; background:linear-gradient(90deg,rgba(30,12,60,.82) 0%,rgba(30,12,60,.55) 45%,rgba(30,12,60,0) 78%); }
+  .hero-text h1 { font-size:2.7rem; line-height:1.15; max-width:560px; text-shadow:0 2px 14px rgba(0,0,0,.4); }
+  .hero-text h1 span { color:#ffb347; }
+  .tag { margin-top:14px; font-size:1.12rem; color:#f7ecff; max-width:520px; line-height:1.55; text-shadow:0 1px 8px rgba(0,0,0,.45); }
   .hero-btn { display:inline-block; margin-top:26px; background:#ffb347; color:#3a1c00; font-weight:800; text-decoration:none; padding:14px 28px; border-radius:999px; box-shadow:0 10px 24px rgba(0,0,0,.25); }
   main { max-width:880px; margin:0 auto; padding:44px 20px 20px; }
   h2.section { font-size:1.7rem; text-align:center; }
@@ -37,7 +43,10 @@
   footer { text-align:center; padding:36px 20px 44px; color:#96754a; font-size:.9rem; line-height:1.7; }
   footer a { color:#a35c10; }
   @media (max-width:640px) {
-    .logo { font-size:2.3rem; }
+    nav .links { display:none; }
+    .hero-text h1 { font-size:1.7rem; }
+    .tag { font-size:.98rem; }
+    .hero-img { min-height:420px; }
     .product { flex-direction:column; text-align:center; }
     .product img { width:160px; }
     .buy { justify-content:center; }
@@ -45,22 +54,35 @@
 </style>
 </head>
 <body>
-  <header>
+  <nav>
     <img class="logo-img" src="logo-criamundo.webp" alt="Logotipo da CriaMundo">
     <div class="logo">Cria<span>Mundo</span></div>
-    <p class="tag">Criamos produtos digitais que despertam imaginação, aprendizado e momentos em família — para crianças, adultos, educadores e todo mundo que ama criar. ✨</p>
-    <a class="hero-btn" href="#produtos">Conhecer nossos produtos</a>
-    <img class="hero-img" src="hero-criamundo.webp" alt="Famílias criando, colorindo e aprendendo juntas">
+    <div class="links">
+      <a href="#segmentos">Para quem é</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#sobre">Sobre</a>
+    </div>
+  </nav>
+
+  <header>
+    <img class="hero-img" src="hero-real.webp" alt="Pessoas de várias idades usando produtos digitais da CriaMundo">
+    <div class="hero-text">
+      <h1>Um mundo de produtos digitais para <span>criar, aprender e se divertir</span></h1>
+      <p class="tag">Livros de colorir, atividades, guias e materiais digitais para famílias, crianças, adultos, educadores, criadores e pequenos negócios — direto no seu e-mail, sem complicação.</p>
+      <a class="hero-btn" href="#produtos">Conhecer nossos produtos</a>
+    </div>
   </header>
 
   <main>
-    <h2 class="section">Um mundo de criação para cada momento</h2>
+    <h2 class="section" id="segmentos">Um mundo de criação para cada momento</h2>
     <p class="sub">Da infância à vida adulta, a CriaMundo transforma ideias em experiências digitais cheias de cor, aprendizado e alegria.</p>
     <div class="grid" style="margin-bottom:52px;">
       <div class="soon"><div class="icon">👨‍👩‍👧‍👦</div><h4>Para famílias</h4><p>Momentos juntos, longe das telas e perto de quem importa.</p></div>
       <div class="soon"><div class="icon">🎨</div><h4>Para crianças</h4><p>Colorir, brincar, imaginar e aprender se divertindo.</p></div>
       <div class="soon"><div class="icon">🧠</div><h4>Para adultos</h4><p>Relaxar, criar e cuidar da mente com atividades prazerosas.</p></div>
       <div class="soon"><div class="icon">🍎</div><h4>Para educadores</h4><p>Materiais criativos para sala de aula e para casa.</p></div>
+      <div class="soon"><div class="icon">🎬</div><h4>Para criadores</h4><p>Modelos, kits e recursos para produzir conteúdo com qualidade.</p></div>
+      <div class="soon"><div class="icon">💼</div><h4>Para pequenos negócios</h4><p>Materiais digitais práticos para organizar, divulgar e vender mais.</p></div>
     </div>
 
     <h2 class="section" id="produtos">Nossos produtos</h2>
@@ -89,7 +111,7 @@
       <div class="soon"><div class="icon">📚</div><h4>Guias e materiais digitais</h4><p>Conteúdo prático, direto ao ponto.</p></div>
     </div>
 
-    <h2 class="section" style="margin-top:52px;">Sobre a CriaMundo</h2>
+    <h2 class="section" id="sobre" style="margin-top:52px;">Sobre a CriaMundo</h2>
     <p class="about" style="margin-top:14px;">A CriaMundo nasceu para criar produtos digitais que fazem bem: diversão sem tela, criatividade em família e materiais feitos com capricho, a preço justo. Cada lançamento é pensado para você baixar, usar e aproveitar — sem complicação.</p>
   </main>
 
