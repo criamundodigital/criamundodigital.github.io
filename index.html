@@ -7,6 +7,7 @@
 <meta name="description" content="CriaMundo: produtos digitais criativos para toda a família. Livros de colorir, atividades e muito mais, direto no seu e-mail.">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; }
+  html { scroll-behavior:smooth; }
   body { background:#fffaf2; color:#33241a; }
   nav { background:#2b1a4d; color:#fff; display:flex; align-items:center; gap:14px; padding:12px 28px; position:sticky; top:0; z-index:10; box-shadow:0 4px 18px rgba(0,0,0,.25); }
   .logo-img { width:54px; height:54px; object-fit:cover; border-radius:50%; border:2px solid rgba(255,255,255,.85); background:#fff; }
@@ -54,9 +55,11 @@
 </style>
 </head>
 <body>
-  <nav>
-    <img class="logo-img" src="logo-criamundo.webp" alt="Logotipo da CriaMundo">
-    <div class="logo">Cria<span>Mundo</span></div>
+  <nav id="topo">
+    <a href="#topo" style="display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;" title="Voltar ao início">
+      <img class="logo-img" src="logo-criamundo.webp" alt="Logotipo da CriaMundo">
+      <div class="logo">Cria<span>Mundo</span></div>
+    </a>
     <div class="links">
       <a href="#segmentos">Para quem é</a>
       <a href="#produtos">Produtos</a>
