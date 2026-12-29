@@ -3,51 +3,86 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CriaMundo — Produtos Digitais</title>
-<meta name="description" content="CriaMundo: produtos digitais criativos para a sua família. Conheça o Caramelo nas Férias, livro de colorir e atividades em PDF.">
+<title>CriaMundo — Produtos Digitais Criativos</title>
+<meta name="description" content="CriaMundo: produtos digitais criativos para toda a família. Livros de colorir, atividades e muito mais, direto no seu e-mail.">
 <style>
   * { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; }
-  body { background:linear-gradient(160deg,#fff7e8 0%,#ffe9c9 45%,#ffd9a8 100%); min-height:100vh; color:#3a2a18; }
-  .wrap { max-width:520px; margin:0 auto; padding:36px 20px 48px; text-align:center; }
-  .logo { font-size:2.4rem; font-weight:800; letter-spacing:-.5px; }
-  .logo span { color:#e07b1f; }
-  .tag { margin-top:6px; font-size:1rem; color:#7a5a33; }
-  .card { background:#fff; border-radius:22px; padding:22px; margin-top:28px; box-shadow:0 14px 34px rgba(160,95,20,.18); text-align:left; }
-  .card img { width:100%; border-radius:14px; display:block; }
-  .card h2 { font-size:1.45rem; margin:16px 0 6px; }
-  .card p { color:#6b5236; line-height:1.5; font-size:.98rem; }
-  .price { margin:14px 0 4px; font-size:1.5rem; font-weight:800; color:#c96a12; }
-  .price small { font-size:.85rem; font-weight:600; color:#7a5a33; }
-  .btn { display:block; text-align:center; text-decoration:none; font-weight:700; border-radius:14px; padding:15px 18px; margin-top:12px; font-size:1.02rem; transition:transform .12s ease, box-shadow .12s ease; }
-  .btn:active { transform:scale(.98); }
+  body { background:#fffaf2; color:#33241a; }
+  header { background:linear-gradient(135deg,#2b1a4d 0%,#5b2a86 55%,#e07b1f 130%); color:#fff; text-align:center; padding:64px 20px 56px; }
+  .logo { font-size:3rem; font-weight:800; letter-spacing:-1px; }
+  .logo span { color:#ffb347; }
+  .tag { margin-top:10px; font-size:1.12rem; color:#f3e4ff; }
+  .hero-btn { display:inline-block; margin-top:26px; background:#ffb347; color:#3a1c00; font-weight:800; text-decoration:none; padding:14px 28px; border-radius:999px; box-shadow:0 10px 24px rgba(0,0,0,.25); }
+  main { max-width:880px; margin:0 auto; padding:44px 20px 20px; }
+  h2.section { font-size:1.7rem; text-align:center; }
+  p.sub { text-align:center; color:#7a5a44; margin:8px 0 30px; }
+  .product { display:flex; gap:26px; background:#fff; border-radius:24px; padding:26px; box-shadow:0 16px 40px rgba(90,50,10,.13); align-items:center; }
+  .product img { width:190px; border-radius:14px; box-shadow:0 10px 24px rgba(0,0,0,.18); flex-shrink:0; }
+  .badge { display:inline-block; background:#ffe9c9; color:#a35c10; font-weight:700; font-size:.8rem; padding:5px 12px; border-radius:999px; text-transform:uppercase; letter-spacing:.5px; }
+  .product h3 { font-size:1.55rem; margin:12px 0 8px; }
+  .product p { color:#6b5236; line-height:1.55; }
+  .price { margin:16px 0 6px; font-size:1.6rem; font-weight:800; color:#c96a12; }
+  .price small { font-size:.85rem; font-weight:600; color:#7a5a44; }
+  .buy { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+  .btn { text-decoration:none; font-weight:700; border-radius:12px; padding:13px 20px; font-size:.98rem; }
   .btn-main { background:linear-gradient(90deg,#f59a23,#e07b1f); color:#fff; box-shadow:0 8px 20px rgba(224,123,31,.35); }
   .btn-alt { background:#fff4e3; color:#a35c10; border:2px solid #f2c184; }
-  .soon { margin-top:26px; background:rgba(255,255,255,.65); border:2px dashed #e8b877; border-radius:18px; padding:18px; color:#8a6435; font-weight:600; }
-  footer { margin-top:34px; font-size:.85rem; color:#96754a; line-height:1.6; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:8px; }
+  .soon { background:#fff; border:2px dashed #e8b877; border-radius:20px; padding:28px 20px; text-align:center; color:#8a6435; }
+  .soon .icon { font-size:2rem; }
+  .soon h4 { margin:10px 0 6px; color:#5f4126; }
+  .about { text-align:center; max-width:640px; margin:0 auto; color:#6b5236; line-height:1.65; }
+  footer { text-align:center; padding:36px 20px 44px; color:#96754a; font-size:.9rem; line-height:1.7; }
   footer a { color:#a35c10; }
+  @media (max-width:640px) {
+    .logo { font-size:2.3rem; }
+    .product { flex-direction:column; text-align:center; }
+    .product img { width:160px; }
+    .buy { justify-content:center; }
+  }
 </style>
 </head>
 <body>
-  <main class="wrap">
+  <header>
     <div class="logo">Cria<span>Mundo</span></div>
-    <p class="tag">Produtos digitais criativos para a sua família 💛</p>
+    <p class="tag">Produtos digitais criativos para toda a família ✨</p>
+    <a class="hero-btn" href="#produtos">Ver produtos</a>
+  </header>
 
-    <section class="card">
+  <main>
+    <h2 class="section" id="produtos">Nossos produtos</h2>
+    <p class="sub">Feitos com carinho, entregues na hora no seu e-mail.</p>
+
+    <section class="product">
       <img src="capa-caramelo.jpg" alt="Capa do livro Caramelo nas Férias">
-      <h2>🐶 Caramelo nas Férias</h2>
-      <p>Livro de colorir e atividades sem tela para as férias, com o Caramelo, um vira-lata bem brasileiro. São <strong>50 ilustrações</strong> para colorir, <strong>20 atividades</strong>, historinha, mapa das férias e certificado. PDF em A4 para imprimir em casa ou colorir no tablet — chega na hora no seu e-mail depois do pagamento.</p>
-      <div class="price">R$ 19,90 <small>· pagamento único · Pix, cartão ou boleto</small></div>
-      <a class="btn btn-main" href="https://chk.eduzz.com/mpeyev3y">Quero o livro completo 🐾</a>
-      <a class="btn btn-alt" href="https://go.hotmart.com/J109267364C">Comprar pela Hotmart</a>
-      <a class="btn btn-alt" href="https://pay.kiwify.com.br/1dVoJOC">Comprar pela Kiwify</a>
+      <div>
+        <span class="badge">Primeiro lançamento</span>
+        <h3>🐶 Caramelo nas Férias</h3>
+        <p>Livro de colorir e atividades sem tela para as férias, com o Caramelo, um vira-lata bem brasileiro. São <strong>50 ilustrações</strong> para colorir, <strong>20 atividades</strong>, historinha, mapa das férias e certificado. PDF em A4 para imprimir em casa ou colorir no tablet.</p>
+        <div class="price">R$ 19,90 <small>· pagamento único · Pix, cartão ou boleto</small></div>
+        <div class="buy">
+          <a class="btn btn-main" href="https://chk.eduzz.com/mpeyev3y">Comprar agora 🐾</a>
+          <a class="btn btn-alt" href="https://go.hotmart.com/J109267364C">Hotmart</a>
+          <a class="btn btn-alt" href="https://pay.kiwify.com.br/1dVoJOC">Kiwify</a>
+        </div>
+      </div>
     </section>
 
-    <div class="soon">✨ Novos produtos da CriaMundo em breve…</div>
+    <h2 class="section" style="margin-top:52px;">Vem aí na CriaMundo</h2>
+    <p class="sub">Novos produtos digitais a caminho.</p>
+    <div class="grid">
+      <div class="soon"><div class="icon">🎨</div><h4>Novos livros de colorir</h4><p>Outras aventuras e personagens em breve.</p></div>
+      <div class="soon"><div class="icon">🧩</div><h4>Atividades e passatempos</h4><p>Kits para crianças e adultos saírem da tela.</p></div>
+      <div class="soon"><div class="icon">📚</div><h4>Guias e materiais digitais</h4><p>Conteúdo prático, direto ao ponto.</p></div>
+    </div>
 
-    <footer>
-      CriaMundo · produtos 100% digitais, sem envio físico<br>
-      Dúvidas? <a href="mailto:ratotoliz@gmail.com">ratotoliz@gmail.com</a>
-    </footer>
+    <h2 class="section" style="margin-top:52px;">Sobre a CriaMundo</h2>
+    <p class="about" style="margin-top:14px;">A CriaMundo nasceu para criar produtos digitais que fazem bem: diversão sem tela, criatividade em família e materiais feitos com capricho, a preço justo. Cada lançamento é pensado para você baixar, usar e aproveitar — sem complicação.</p>
   </main>
+
+  <footer>
+    CriaMundo · produtos 100% digitais, sem envio físico<br>
+    Dúvidas? <a href="mailto:ratotoliz@gmail.com">ratotoliz@gmail.com</a>
+  </footer>
 </body>
 </html>
